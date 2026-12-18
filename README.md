@@ -1,3 +1,5 @@
+<h3>
+
 ```ruby
 class Metehan < Developer
   def role  = "Backend Developer @ Paraşüt"
@@ -12,7 +14,9 @@ class Metehan < Developer
 end
 
 Metehan.new.greet   # => "Thanks for stopping by 👋"
-Metehan.new.secrets # => NoMethodError: private method 'secrets' called
+Metehan.new.secrets # => NoMethodError
 ```
+
+</h3>
 
 🌐 [metehangulac.com](https://metehangulac.com) &nbsp;·&nbsp; 𝕏 [@metehanglc](https://x.com/metehanglc) &nbsp;·&nbsp; ✉️ [email](mailto:metehanglc@protonmail.com)
