@@ -1,29 +1,18 @@
-### Hey there, I'm [Metehan!](https://metehangulac.com) 👋
+```ruby
+class Metehan < Developer
+  def role  = "Backend Developer @ Paraşüt"
+  def stack = %i[ruby rails postgresql redis docker]
+  def setup = %i[neovim tmux zsh]
 
-<!--
+  def deploy_on_friday? = false
+  def money = BigDecimal # never Float
+  def greet = "Thanks for stopping by 👋"
 
-Here are some ideas to get you started:
+  private def secrets = ENV.fetch("NICE_TRY")
+end
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Metehan.new.greet   # => "Thanks for stopping by 👋"
+Metehan.new.secrets # => NoMethodError: private method 'secrets' called
+```
 
-- 🔭 I’m currently working on Javascript
-- 🌱 I’m currently learning Go
-
-
-<h2>🏆 Github Profile Trophy</h2>
-<img src="https://github-profile-trophy.vercel.app/?username=mthnglac&column=8&theme=gruvbox"/>
-
----
-
-<div>
-  <img height="170" align="left" src="https://github-readme-stats.vercel.app/api?username=mthnglac&count_private=true&include_all_commits=true&theme=gruvbox" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mthnglac&layout=compact&langs_count=8&theme=gruvbox" />
-</div>
+🌐 [metehangulac.com](https://metehangulac.com) &nbsp;·&nbsp; 𝕏 [@metehanglc](https://x.com/metehanglc) &nbsp;·&nbsp; ✉️ [email](mailto:metehanglc@protonmail.com)
