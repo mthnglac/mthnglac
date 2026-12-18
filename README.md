@@ -2,9 +2,10 @@
 
 ```ruby
 class Metehan < Developer
-  def role  = "Backend Developer @ Paraşüt"
-  def stack = %i[ruby rails postgres redis]
-  def setup = %i[neovim tmux zsh]
+  def role    = "Senior Software Engineer"
+  def company = "Paraşüt"
+  def stack   = %i[ruby rails postgres redis]
+  def setup   = %i[neovim tmux zsh]
 
   def deploy_on_friday? = false
   def money = BigDecimal # never Float
